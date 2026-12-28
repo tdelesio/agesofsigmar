@@ -15,6 +15,7 @@ import { Badge } from '@/components/ui/badge';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { DEFAULT_FACTIONS } from '../data/default-factions';
 import { GameState, Faction, Unit, GamePhase, Weapon, Ability, UnitState, AppliedModifier } from '../types';
+import { OriginalCardsMenu } from '@/components/OriginalCardsMenu';
 import { getActiveModifiers as libGetActiveModifiers, getBattleDamagedOverride as libGetBattleDamagedOverride, calculateStatValue, isTargetingSingularFriendlyUnit, analyzeAbilityRule, ParsedRuleResult, getActiveBloodRitesRound, isAbilityActiveInTurn, getActiveAbilityModifications } from '@/lib/rules-engine';
 
 const shownPromptsCache = new Set<string>();
@@ -3652,6 +3653,7 @@ export default function TrackerPage() {
             <Badge variant="outline" className="border-amber-500/20 text-amber-500 font-black">
               ROUND {gameState.round}
             </Badge>
+            <OriginalCardsMenu faction={faction} />
           </div>
 
           <div className="flex items-center gap-6">

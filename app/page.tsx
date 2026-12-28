@@ -12,6 +12,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Badge } from '@/components/ui/badge';
 import { DEFAULT_FACTIONS, mergeFactions } from './data/default-factions';
 import { Faction, GameState, UnitState } from './types';
+import { CardsApiResponse, FactionCardFolder, findFactionCardFolder } from '@/lib/card-images';
 
 const getPhaseLabel = (phase: string, appliedPhase?: string) => {
   if (phase === 'passive') {
@@ -33,6 +34,7 @@ export default function HomePage() {
   });
   const [hasActiveGame, setHasActiveGame] = useState(false);
   const [showUntested, setShowUntested] = useState(false);
+  const [cardFolders, setCardFolders] = useState<Record<string, FactionCardFolder>>({});
 
   // Single Player (User) Choices
   const [factionId, setFactionId] = useState('');
@@ -74,6 +76,15 @@ export default function HomePage() {
     if (activeGame) {
       setHasActiveGame(true);
     }
+
+    fetch('/api/cards', { cache: 'no-store' })
+      .then(res => res.json())
+      .then((data: CardsApiResponse) => {
+        setCardFolders(data.folders || {});
+      })
+      .catch(err => {
+        console.error('Failed to check original card folders:', err);
+      });
   }, []);
 
   const faction = factions.find(f => f.id === factionId);
@@ -255,13 +266,27 @@ export default function HomePage() {
                 <option value="">-- Choose Your Faction --</option>
                 {factions
                   .filter(f => showUntested || f.isTested)
-                  .map(f => (
-                    <option key={f.id} value={f.id}>
-                      {f.name} ({f.spearheadName}){!f.isTested ? ' (Untested)' : ''}
-                    </option>
-                  ))
+                  .map(f => {
+                    const hasCards = Boolean(findFactionCardFolder(cardFolders, f.name, f.spearheadName));
+                    return (
+                      <option key={f.id} value={f.id}>
+                        {f.name} ({f.spearheadName}){!f.isTested ? ' (Untested)' : ''}{hasCards ? ' +' : ''}
+                      </option>
+                    );
+                  })
                 }
               </select>
+              {faction && (() => {
+                const folder = findFactionCardFolder(cardFolders, faction.name, faction.spearheadName);
+                if (!folder) return null;
+                return (
+                  <div className="flex items-center gap-2">
+                    <Badge variant="outline" className="text-[10px] font-bold text-emerald-400 border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5">
+                      Original Cards Loaded ({folder.files.length} images)
+                    </Badge>
+                  </div>
+                );
+              })()}
             </div>
 
             {/* Faction Customizer */}
