@@ -5920,6 +5920,510 @@
     ]
   },
   {
+    "id": "khazalite-holds-drakkbluds-clanguard",
+    "name": "Khazalite Holds",
+    "spearheadName": "Drakkblud’s Clanguard",
+    "battleTraits": [
+      {
+        "id": "honourThoseWithGazul",
+        "name": "HONOUR THOSE WITH GAZUL",
+        "effect": "Give 1 grudge mark to a friendly unit.",
+        "phase": "hero",
+        "timing": "Once Per Turn, Your Hero Phase",
+        "once": "once-per-turn"
+      }
+    ],
+    "regimentAbilities": [
+      {
+        "id": "guidedByInghilde",
+        "name": "GUIDED BY INGHILDE",
+        "effect": "Declare: Pick a friendly INFANTRY unit to be the target.\nEffect: Remove the target from the battlefield and set it up again on the battlefield more than 6\" from all enemy units.",
+        "phase": "hero",
+        "timing": "Once Per Battle, Any Hero Phase",
+        "once": "once-per-battle"
+      },
+      {
+        "id": "settleTheGrudge",
+        "name": "SETTLE THE GRUDGE",
+        "effect": "Declare: Pick an enemy unit to be grudged.\nEffect: For the rest of the battle, you can re-roll hit rolls of 1 for combat attacks made by friendly INFANTRY units that target the grudged unit.",
+        "phase": "deployment",
+        "timing": "Once Per Battle, Deployment Phase",
+        "once": "once-per-battle"
+      }
+    ],
+    "enhancements": [
+      {
+        "id": "brazenIntimidation",
+        "name": "BRAZEN INTIMIDATION",
+        "effect": "Declare: Pick a visible enemy unit within 12\" of your general to be the target.\nEffect: Subtract D6 from the target’s control score until the start of your next turn.",
+        "phase": "hero",
+        "timing": "Once Per Battle, Your Hero Phase",
+        "once": "once-per-battle"
+      },
+      {
+        "id": "wellHonedTactics",
+        "name": "WELL-HONED TACTICS",
+        "effect": "Declare: Pick a visible friendly unit wholly within 12\" of your general to be the target.\nEffect: The target can use RETREAT abilities and still use CHARGE abilities later in the turn. In addition, no mortal damage is inflicted on the target by RETREAT abilities it uses this turn.",
+        "phase": "movement",
+        "timing": "Once Per Battle, Your Movement Phase",
+        "once": "once-per-battle"
+      },
+      {
+        "id": "ragnissonsCobaltAle",
+        "name": "RAGNISSON’S COBALT ALE",
+        "effect": "Add 2 to the Attacks characteristic of your general’s melee weapon.",
+        "phase": "passive",
+        "timing": "Passive",
+        "once": "none"
+      },
+      {
+        "id": "grudgeLedRetribution",
+        "name": "GRUDGE-LED RETRIBUTION",
+        "effect": "Declare: Pick a friendly unit that is not in combat and had any damage points allocated to it this phase to be the target.\nEffect: The target can use the ‘Normal Move’ ability as if it were your movement phase.",
+        "phase": "shooting",
+        "timing": "Enemy Shooting Phase",
+        "once": "none"
+      }
+    ],
+    "units": [
+      {
+        "id": "hjuldaDrakkblud",
+        "name": "Hjulda Drakkblud",
+        "move": 4,
+        "control": 2,
+        "health": 5,
+        "models": 1,
+        "save": 3,
+        "ward": 0,
+        "isHero": true,
+        "weapons": [
+          {
+            "name": "Azangrom",
+            "range": "Melee",
+            "attacks": "6",
+            "hit": 3,
+            "wound": 3,
+            "rend": 2,
+            "damage": "2",
+            "abilities": "Crit (Mortal)"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "browbeater",
+            "name": "BROWBEATER",
+            "effect": "Declare: Pick a visible friendly Clanshields unit wholly within 12\" of this unit to be the target.\nEffect: Roll a dice. If this unit has any grudge marks, you can re-roll the roll. On a 3+, add 1 to the Rend characteristic of the target’s melee weapons until the start of your next turn.",
+            "phase": "hero",
+            "timing": "Your Hero Phase",
+            "once": "none"
+          }
+        ]
+      },
+      {
+        "id": "clanshields1",
+        "name": "Clanshields",
+        "move": 4,
+        "control": 1,
+        "health": 1,
+        "models": 5,
+        "save": 3,
+        "ward": 0,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Kromdron Weapon",
+            "range": "Melee",
+            "attacks": "2",
+            "hit": 3,
+            "wound": 4,
+            "rend": 0,
+            "damage": "1",
+            "abilities": "Anti-INFANTRY (+1 Rend)"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "toughAsStone",
+            "name": "TOUGH AS STONE",
+            "effect": "Effect: Subtract 1 from the Rend characteristic of weapons used for combat attacks that target this unit while every model in this unit is contesting an objective you control.\nWhile this unit has any grudge marks, instead, subtract 1 from the Rend characteristic of weapons used for attacks that target this unit while this unit is wholly within enemy territory.",
+            "phase": "passive",
+            "timing": "Passive",
+            "once": "none"
+          }
+        ],
+        "isReinforcement": true
+      },
+      {
+        "id": "clanshields2",
+        "name": "Clanshields",
+        "move": 4,
+        "control": 1,
+        "health": 1,
+        "models": 5,
+        "save": 3,
+        "ward": 0,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Kromdron Weapon",
+            "range": "Melee",
+            "attacks": "2",
+            "hit": 3,
+            "wound": 4,
+            "rend": 0,
+            "damage": "1",
+            "abilities": "Anti-INFANTRY (+1 Rend)"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "toughAsStone",
+            "name": "TOUGH AS STONE",
+            "effect": "Effect: Subtract 1 from the Rend characteristic of weapons used for combat attacks that target this unit while every model in this unit is contesting an objective you control.\nWhile this unit has any grudge marks, instead, subtract 1 from the Rend characteristic of weapons used for attacks that target this unit while this unit is wholly within enemy territory.",
+            "phase": "passive",
+            "timing": "Passive",
+            "once": "none"
+          }
+        ],
+        "isReinforcement": true
+      },
+      {
+        "id": "gholemsOfGazul",
+        "name": "Gholems of Gazul",
+        "move": 6,
+        "control": 2,
+        "health": 5,
+        "models": 3,
+        "save": 3,
+        "ward": 0,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Gazulite Great Hammer",
+            "range": "Melee",
+            "attacks": "3",
+            "hit": 4,
+            "wound": 2,
+            "rend": 2,
+            "damage": "3"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "gazulsMight",
+            "name": "GAZUL’S MIGHT",
+            "effect": "Effect: Add 2 to this unit’s control score if it charged in the same turn.",
+            "phase": "passive",
+            "timing": "Passive",
+            "once": "none"
+          }
+        ]
+      },
+      {
+        "id": "oathkeeperCannon",
+        "name": "Oathkeeper Cannon",
+        "move": 4,
+        "control": 2,
+        "health": 6,
+        "models": 1,
+        "save": 3,
+        "ward": 0,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Oathkeeper Shot",
+            "range": "24\"",
+            "attacks": "3",
+            "hit": 4,
+            "wound": 2,
+            "rend": 2,
+            "damage": "D3+2"
+          },
+          {
+            "name": "Oathkeeper Crew Tools",
+            "range": "Melee",
+            "attacks": "3",
+            "hit": 4,
+            "wound": 4,
+            "rend": 0,
+            "damage": "1"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "oathkeeperApprenticeRunestriker",
+            "name": "OATHKEEPER APPRENTICE RUNESTRIKER",
+            "effect": "Declare: Pick an enemy unit that was targeted by all of this unit’s shooting attacks this turn to be the target.\nEffect: Roll a dice. While this unit has any grudge marks, you can re-roll the roll. On a 3+, pick 1 of the following effects:\nRune of Sundering: Until the start of your next turn, subtract 1 from wound rolls for the target’s combat attacks. You cannot pick this effect in your next turn.\nRune of Burning: For the rest of the turn, add 1 to hit rolls for combat attacks that target that enemy unit. You cannot pick this effect in your next turn.\nRune of Shock: The target has STRIKE-LAST for the rest of the turn. You cannot pick this effect in your next turn.",
+            "phase": "shooting",
+            "timing": "Once Per Turn (Army), Your Shooting Phase",
+            "once": "once-per-turn"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "khazalite-holds-magmic-fyrd",
+    "name": "Khazalite Holds",
+    "spearheadName": "Magmic Fyrd",
+    "battleTraits": [
+      {
+        "id": "furyForTheFallen",
+        "name": "FURY FOR THE FALLEN",
+        "effect": "Add 1 to the Attacks characteristic of melee weapons used by your Vulkyn Flameseekers and Auric Hearthguard units while they have half or less than half of their starting models.\nAdd 1 to the Attacks characteristic of your Auric Runesmiter’s melee weapons while it has 3 or more damage points.\nAdd 1 to the Attacks characteristic of your general’s melee weapons while they have 8 or more damage points.",
+        "phase": "passive",
+        "timing": "Passive",
+        "once": "none"
+      },
+      {
+        "id": "fieryReinforcements",
+        "name": "FIERY REINFORCEMENTS",
+        "effect": "Your Auric Hearthguard unit is not set up during the deployment phase. Instead, from the third battle round onwards, it can use the following ability:\nSet up this unit on the battlefield, within 1\" of a battlefield edge and more than 6\" from all enemy units.",
+        "phase": "start",
+        "timing": "Start of Your Turn",
+        "once": "none"
+      },
+      {
+        "id": "berserkCharge",
+        "name": "BERSERK CHARGE",
+        "effect": "You can re-roll the charge roll. If you do, until the start of your next turn, the unit using that CHARGE ability has STRIKE-FIRST if it charged in the same turn.",
+        "phase": "charge",
+        "timing": "Once Per Battle (Army), Reaction: You declared a CHARGE ability for a friendly unit",
+        "once": "once-per-battle"
+      }
+    ],
+    "regimentAbilities": [
+      {
+        "id": "eagerForBattle",
+        "name": "EAGER FOR BATTLE",
+        "effect": "Declare: Pick a friendly non-MONSTER unit to be the target.\nEffect: The target can use the ‘Normal Move’ ability as if it were your movement phase.",
+        "phase": "deployment",
+        "timing": "Once Per Battle (Army), Deployment Phase",
+        "once": "once-per-battle"
+      },
+      {
+        "id": "flamingRunes",
+        "name": "FLAMING RUNES",
+        "effect": "Declare: Pick a friendly unit to use this ability, then pick an enemy unit in combat with it to be the target.\nEffect: Roll 6 dice. For each 4+, inflict 1 mortal damage on the target. The unit using this ability cannot use this ability for the rest of the battle.",
+        "phase": "end",
+        "timing": "Once Per Turn (Army), End of Enemy Turn",
+        "once": "once-per-turn"
+      }
+    ],
+    "enhancements": [
+      {
+        "id": "haloOfFlames",
+        "name": "HALO OF FLAMES",
+        "effect": "Your general has WARD (4+) for the rest of the turn. Then, from the start of the next turn, subtract 1 from ward rolls for your general for the rest of the battle.",
+        "phase": "combat",
+        "timing": "Once Per Battle, Any Combat Phase",
+        "once": "once-per-battle"
+      },
+      {
+        "id": "stokeTheFire",
+        "name": "STOKE THE FIRE",
+        "effect": "For the rest of the phase:\n- The Attacks characteristic of your general’s Roaring Fyrestream is D3+4 instead of 4.\n- For each unmodified hit roll of 1 for your general’s shooting attacks, allocate D3 damage points to your general after the SHOOT ability has been resolved (ward rolls cannot be made for those damage points).",
+        "phase": "shooting",
+        "timing": "Once Per Battle, Your Shooting Phase",
+        "once": "once-per-battle"
+      },
+      {
+        "id": "fyrespawn",
+        "name": "FYRESPAWN",
+        "effect": "Declare: Pick an enemy unit in combat with your general to be the target.\nEffect: Inflict 1 mortal damage on the target.",
+        "phase": "end",
+        "timing": "End of Any Turn",
+        "once": "none"
+      },
+      {
+        "id": "lodgefather",
+        "name": "LODGEFATHER",
+        "effect": "Add 1 to ward rolls for friendly non-MONSTER units while they are wholly within 3\" of your general.",
+        "phase": "passive",
+        "timing": "Passive",
+        "once": "none"
+      }
+    ],
+    "units": [
+      {
+        "id": "auricRunefatherOnMagmadroth",
+        "name": "Auric Runefather on Magmadroth",
+        "move": 10,
+        "control": 5,
+        "health": 14,
+        "models": 1,
+        "save": 4,
+        "ward": 6,
+        "isHero": true,
+        "weapons": [
+          {
+            "name": "Roaring Fyrestream",
+            "range": "10\"",
+            "attacks": "4",
+            "hit": 3,
+            "wound": 3,
+            "rend": 1,
+            "damage": "D3",
+            "abilities": "Companion"
+          },
+          {
+            "name": "Latchkey Grandaxe",
+            "range": "Melee",
+            "attacks": "4",
+            "hit": 3,
+            "wound": 3,
+            "rend": 2,
+            "damage": "3"
+          },
+          {
+            "name": "Magmadroth’s Maw, Claws and Horns",
+            "range": "Melee",
+            "attacks": "6",
+            "hit": 4,
+            "wound": 2,
+            "rend": 2,
+            "damage": "3",
+            "abilities": "Companion"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "battleDamaged",
+            "name": "BATTLE DAMAGED",
+            "effect": "Effect: While this unit has 10 or more damage points, the Attacks characteristic of its Magmadroth’s Maw, Claws and Horns is 4.",
+            "phase": "passive",
+            "timing": "Passive",
+            "once": "none"
+          },
+          {
+            "id": "volcanicBlood",
+            "name": "VOLCANIC BLOOD",
+            "effect": "Effect: Subtract 1 from the control scores of enemy units while they are in combat with this unit.",
+            "phase": "passive",
+            "timing": "Passive",
+            "once": "none"
+          }
+        ]
+      },
+      {
+        "id": "auricRunesmiter",
+        "name": "Auric Runesmiter",
+        "move": 4,
+        "control": 2,
+        "health": 5,
+        "models": 1,
+        "save": 5,
+        "ward": 6,
+        "isHero": true,
+        "weapons": [
+          {
+            "name": "Latch-axe",
+            "range": "Melee",
+            "attacks": "4",
+            "hit": 3,
+            "wound": 3,
+            "rend": 1,
+            "damage": "2"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "awakenTheRunes",
+            "name": "AWAKEN THE RUNES",
+            "effect": "Declare: Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a chanting roll of D6.\nEffect: On a 3+, subtract 1 from wound rolls for combat attacks that target that friendly unit until the start of your next turn.",
+            "phase": "hero",
+            "timing": "Your Hero Phase",
+            "once": "none"
+          }
+        ]
+      },
+      {
+        "id": "vulkynFlameseekers",
+        "name": "Vulkyn Flameseekers",
+        "move": 4,
+        "control": 1,
+        "health": 2,
+        "models": 9,
+        "save": 5,
+        "ward": 6,
+        "isHero": false,
+        "notes": "1 model in this unit is a Kyndledroth. The Kyndledroth is armed with Kyndledroth’s Fangs instead of Vulkyn Weapons.",
+        "weapons": [
+          {
+            "name": "Vulkyn Weapons",
+            "range": "Melee",
+            "attacks": "3",
+            "hit": 3,
+            "wound": 3,
+            "rend": 1,
+            "damage": "1"
+          },
+          {
+            "name": "Kyndledroth’s Fangs",
+            "range": "Melee",
+            "attacks": "1",
+            "hit": 3,
+            "wound": 3,
+            "rend": 0,
+            "damage": "2",
+            "abilities": "Companion"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "confoundedBeast",
+            "name": "CONFOUNDED BEAST!",
+            "effect": "Declare: If this unit has a Kyndledroth, pick an enemy unit in combat with this unit to be the target.\nEffect: Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s combat attacks for the rest of the turn.",
+            "phase": "combat",
+            "timing": "Any Combat Phase",
+            "once": "none"
+          }
+        ]
+      },
+      {
+        "id": "auricHearthguard",
+        "name": "Auric Hearthguard",
+        "move": 4,
+        "control": 1,
+        "health": 2,
+        "models": 5,
+        "save": 6,
+        "ward": 6,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Magmapike",
+            "range": "12\"",
+            "attacks": "2",
+            "hit": 4,
+            "wound": 3,
+            "rend": 1,
+            "damage": "1"
+          },
+          {
+            "name": "Magmapike",
+            "range": "Melee",
+            "attacks": "1",
+            "hit": 3,
+            "wound": 3,
+            "rend": 1,
+            "damage": "1"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "moltenRockbolts",
+            "name": "MOLTEN ROCKBOLTS",
+            "effect": "Declare: Pick an enemy unit that had any damage points allocated to it this turn by this unit’s shooting attacks to be the target.\nEffect: Roll a dice. On a 3+, subtract 1\" from the target’s Move characteristic until the start of your next turn.",
+            "phase": "shooting",
+            "timing": "Your Shooting Phase",
+            "once": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "lumineth-realm-lords-hurakan-vanguard",
     "name": "Lumineth Realm-Lords",
     "spearheadName": "Hurakan Vanguard",
@@ -10654,6 +11158,305 @@
             "once": "none"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "seraphon-claws-of-tepok",
+    "name": "Seraphon",
+    "spearheadName": "Claws of Tepok",
+    "battleTraits": [
+      {
+        "id": "dispersedFormations",
+        "name": "DISPERSED FORMATIONS",
+        "effect": "Friendly Terradon Riders and Ripperdactyl Riders units have a coherency range of 2\".",
+        "phase": "passive",
+        "timing": "Passive",
+        "once": "none"
+      },
+      {
+        "id": "blotToad",
+        "name": "BLOT TOAD",
+        "effect": "Place a friendly Blot Toad marker anywhere wholly within friendly territory. Then, place a friendly Blot Toad marker anywhere within enemy territory more than 6\" from all enemy units.\nModels (friendly and enemy) can move through Blot Toad markers but cannot end a move on them, and they cannot be moved other than by using the ‘Harmless Hopping’ ability. Blot Toad markers cannot be placed on models or terrain.",
+        "phase": "deployment",
+        "timing": "Once Per Battle (Army), Deployment Phase",
+        "once": "once-per-battle"
+      },
+      {
+        "id": "harmlessHopping",
+        "name": "HARMLESS HOPPING",
+        "effect": "Declare: Pick a friendly Blot Toad marker to be the target.\nEffect: Pick a point on the battlefield within D6\" of the target. Remove the target from the battlefield and place it so that its base is touching that point.",
+        "phase": "hero",
+        "timing": "Once Per Turn (Army), Any Hero Phase",
+        "once": "once-per-turn"
+      },
+      {
+        "id": "circlingFlocks",
+        "name": "CIRCLING FLOCKS",
+        "effect": "Declare: Pick a friendly Terradon Riders or Ripperdactyl Riders unit to be the target.\nEffect: Return D3 slain models to the target unit. Then, remove the target from the battlefield and set it up again wholly within 6\" of a battlefield edge and more than 6\" from all enemy units.",
+        "phase": "hero",
+        "timing": "Once Per Turn (Army), Any Hero Phase",
+        "once": "once-per-turn"
+      }
+    ],
+    "regimentAbilities": [
+      {
+        "id": "toadStink",
+        "name": "TOAD STINK",
+        "effect": "Subtract 3 from the control scores of enemy units while they are within 1\" of a friendly Blot Toad marker.",
+        "phase": "passive",
+        "timing": "Passive",
+        "once": "none"
+      },
+      {
+        "id": "toadBait",
+        "name": "TOAD BAIT",
+        "effect": "You can pick a point on the battlefield within 6\" of the target instead of D6\".",
+        "phase": "hero",
+        "timing": "Once Per Battle (Army), Reaction: You declared the ‘Harmless Hopping’ ability",
+        "once": "once-per-battle"
+      }
+    ],
+    "enhancements": [
+      {
+        "id": "shieldOfTepok",
+        "name": "SHIELD OF TEPOK",
+        "effect": "If the unmodified hit roll for a shooting attack that targets a friendly unit wholly within 6\" of your general is 1-4, the attack fails and the attack sequence ends.",
+        "phase": "passive",
+        "timing": "Passive",
+        "once": "none"
+      },
+      {
+        "id": "swiftPrognostication",
+        "name": "SWIFT PROGNOSTICATION",
+        "effect": "Each friendly INFANTRY unit can use the ‘Normal Move’ ability as if it were your movement phase.",
+        "phase": "deployment",
+        "timing": "Once Per Battle, Deployment Phase",
+        "once": "once-per-battle"
+      },
+      {
+        "id": "wrathOfXapati",
+        "name": "WRATH OF XAPATI",
+        "effect": "Declare: Pick a visible friendly unit wholly within 12\" of your general to be the target, then make a chanting roll of 2D6.\nEffect: On a 4+, for the rest of the turn, add 1 to the Damage characteristic of the target’s melee weapons while it is within 6\" of any damaged enemy units.",
+        "phase": "hero",
+        "timing": "Your Hero Phase",
+        "once": "none"
+      },
+      {
+        "id": "furyOfTheFlock",
+        "name": "FURY OF THE FLOCK",
+        "effect": "Declare: Pick a friendly Blot Toad marker within 3\" of your general to be the target.\nEffect: Remove the target from the battlefield. Set the Attacks characteristic of this unit’s Astromancer’s Staff to 2D6 for the rest of the turn.",
+        "phase": "combat",
+        "timing": "Any Combat Phase",
+        "once": "none"
+      }
+    ],
+    "units": [
+      {
+        "id": "skinkStarseer",
+        "name": "Skink Starseer",
+        "move": 5,
+        "control": 2,
+        "health": 6,
+        "models": 1,
+        "save": 4,
+        "ward": 0,
+        "isHero": true,
+        "weapons": [
+          {
+            "name": "Astromancer’s Staff",
+            "range": "Melee",
+            "attacks": "3",
+            "hit": 4,
+            "wound": 4,
+            "rend": 1,
+            "damage": "D3"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "markedForDoom",
+            "name": "MARKED FOR DOOM",
+            "effect": "Declare: Pick up to 3 visible enemy units within 12\" of this unit to be the targets, then make a chanting roll of D6.\nEffect: On a 3+, roll 3 dice for each target. Add 1 to each roll if the target is within 3\" of any friendly Blot Toad markers. For each 4+, inflict 1 mortal damage on the target.",
+            "phase": "hero",
+            "timing": "Your Hero Phase",
+            "once": "none"
+          }
+        ]
+      },
+      {
+        "id": "terradonRiders",
+        "name": "Terradon Riders",
+        "move": 14,
+        "control": 1,
+        "health": 3,
+        "models": 3,
+        "save": 5,
+        "ward": 0,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Javelins or Sunleech Bolas",
+            "range": "10\"",
+            "attacks": "3",
+            "hit": 4,
+            "wound": 5,
+            "rend": 0,
+            "damage": "1",
+            "abilities": "Crit (Auto-wound)"
+          },
+          {
+            "name": "Terradon’s Beak",
+            "range": "Melee",
+            "attacks": "3",
+            "hit": 4,
+            "wound": 3,
+            "rend": 1,
+            "damage": "1",
+            "abilities": "Companion"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "swoopingAssault",
+            "name": "SWOOPING ASSAULT",
+            "effect": "Effect: This unit can use the ‘Retreat’ ability as if it were your movement phase. No mortal damage is inflicted on this unit as part of that ability.",
+            "phase": "end",
+            "timing": "End of Your Turn",
+            "once": "none"
+          }
+        ],
+        "isReinforcement": true
+      },
+      {
+        "id": "ripperdactylRiders",
+        "name": "Ripperdactyl Riders",
+        "move": 14,
+        "control": 1,
+        "health": 3,
+        "models": 3,
+        "save": 5,
+        "ward": 0,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Moonstone Warspear",
+            "range": "Melee",
+            "attacks": "2",
+            "hit": 4,
+            "wound": 4,
+            "rend": 0,
+            "damage": "1",
+            "abilities": "Charge (+1 Damage)"
+          },
+          {
+            "name": "Ripperdactyl’s Jaws and Talons",
+            "range": "Melee",
+            "attacks": "3",
+            "hit": 4,
+            "wound": 3,
+            "rend": 1,
+            "damage": "1",
+            "abilities": "Anti-CAVALRY (+1 Rend), Companion"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "toadRage",
+            "name": "TOAD RAGE",
+            "effect": "Effect: Add 1 to the Rend and Attacks characteristics of this unit’s Ripperdactyl’s Jaws while it is within 3\" of any friendly Blot Toad markers.",
+            "phase": "passive",
+            "timing": "Passive",
+            "once": "none"
+          }
+        ],
+        "isReinforcement": true
+      },
+      {
+        "id": "skinks1",
+        "name": "Skinks",
+        "move": 8,
+        "control": 1,
+        "health": 1,
+        "models": 6,
+        "save": 6,
+        "ward": 0,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Javelin or Boltspitter",
+            "range": "12\"",
+            "attacks": "2",
+            "hit": 4,
+            "wound": 4,
+            "rend": 0,
+            "damage": "1",
+            "abilities": "Shoot in Combat"
+          },
+          {
+            "name": "Moonstone Dagger or Club",
+            "range": "Melee",
+            "attacks": "2",
+            "hit": 4,
+            "wound": 5,
+            "rend": 0,
+            "damage": "1"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "pepperedWithHallucinogens",
+            "name": "PEPPERED WITH HALLUCINOGENS",
+            "effect": "Declare: Pick a non-MONSTER enemy unit in combat with this unit to be the target.\nEffect: For the rest of the turn, subtract 1 from hit rolls for the target’s attacks while it is in combat with this unit.",
+            "phase": "combat",
+            "timing": "Once Per Turn (Army), Any Combat Phase",
+            "once": "once-per-turn"
+          }
+        ],
+        "isReinforcement": true
+      },
+      {
+        "id": "skinks2",
+        "name": "Skinks",
+        "move": 8,
+        "control": 1,
+        "health": 1,
+        "models": 6,
+        "save": 6,
+        "ward": 0,
+        "isHero": false,
+        "weapons": [
+          {
+            "name": "Javelin or Boltspitter",
+            "range": "12\"",
+            "attacks": "2",
+            "hit": 4,
+            "wound": 4,
+            "rend": 0,
+            "damage": "1",
+            "abilities": "Shoot in Combat"
+          },
+          {
+            "name": "Moonstone Dagger or Club",
+            "range": "Melee",
+            "attacks": "2",
+            "hit": 4,
+            "wound": 5,
+            "rend": 0,
+            "damage": "1"
+          }
+        ],
+        "abilities": [
+          {
+            "id": "pepperedWithHallucinogens",
+            "name": "PEPPERED WITH HALLUCINOGENS",
+            "effect": "Declare: Pick a non-MONSTER enemy unit in combat with this unit to be the target.\nEffect: For the rest of the turn, subtract 1 from hit rolls for the target’s attacks while it is in combat with this unit.",
+            "phase": "combat",
+            "timing": "Once Per Turn (Army), Any Combat Phase",
+            "once": "once-per-turn"
+          }
+        ],
+        "isReinforcement": true
       }
     ]
   },
