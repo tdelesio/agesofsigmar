@@ -450,6 +450,41 @@
         }
       ]
     },
+    "fyreslayers saga axeband": {
+      "folderName": "FYRESLAYERS - SAGA AXEBAND",
+      "files": [
+        {
+          "filename": "FYRESLAYERS - SAGA AXEBAND - BATTLE TRAITS.png",
+          "baseName": "FYRESLAYERS - SAGA AXEBAND - BATTLE TRAITS",
+          "url": "/cards/FYRESLAYERS%20-%20SAGA%20AXEBAND/FYRESLAYERS%20-%20SAGA%20AXEBAND%20-%20BATTLE%20TRAITS.png"
+        },
+        {
+          "filename": "FYRESLAYERS - SAGA AXEBAND - BATTLESMITH.png",
+          "baseName": "FYRESLAYERS - SAGA AXEBAND - BATTLESMITH",
+          "url": "/cards/FYRESLAYERS%20-%20SAGA%20AXEBAND/FYRESLAYERS%20-%20SAGA%20AXEBAND%20-%20BATTLESMITH.png"
+        },
+        {
+          "filename": "FYRESLAYERS - SAGA AXEBAND - ENHANCEMENTS.png",
+          "baseName": "FYRESLAYERS - SAGA AXEBAND - ENHANCEMENTS",
+          "url": "/cards/FYRESLAYERS%20-%20SAGA%20AXEBAND/FYRESLAYERS%20-%20SAGA%20AXEBAND%20-%20ENHANCEMENTS.png"
+        },
+        {
+          "filename": "FYRESLAYERS - SAGA AXEBAND - HEARTHGUARD BERZERKERS.png",
+          "baseName": "FYRESLAYERS - SAGA AXEBAND - HEARTHGUARD BERZERKERS",
+          "url": "/cards/FYRESLAYERS%20-%20SAGA%20AXEBAND/FYRESLAYERS%20-%20SAGA%20AXEBAND%20-%20HEARTHGUARD%20BERZERKERS.png"
+        },
+        {
+          "filename": "FYRESLAYERS - SAGA AXEBAND - REGIMENT ABILITIES.png",
+          "baseName": "FYRESLAYERS - SAGA AXEBAND - REGIMENT ABILITIES",
+          "url": "/cards/FYRESLAYERS%20-%20SAGA%20AXEBAND/FYRESLAYERS%20-%20SAGA%20AXEBAND%20-%20REGIMENT%20ABILITIES.png"
+        },
+        {
+          "filename": "FYRESLAYERS - SAGA AXEBAND - VULKITE BERZERKERS.png",
+          "baseName": "FYRESLAYERS - SAGA AXEBAND - VULKITE BERZERKERS",
+          "url": "/cards/FYRESLAYERS%20-%20SAGA%20AXEBAND/FYRESLAYERS%20-%20SAGA%20AXEBAND%20-%20VULKITE%20BERZERKERS.png"
+        }
+      ]
+    },
     "gloomspite gitz bad moon madmob": {
       "folderName": "GLOOMSPITE GITZ - BAD MOON MADMOB",
       "files": [
